@@ -1,7 +1,1303 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">
   <url>
     <loc>https://www.hortodasantas.pt/</loc>
-    <lastmod>2026-12-09</lastmod>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/video/poster-desktop.jpg</video:thumbnail_loc>
+      <video:title>Horto da Santas - vista aérea (vídeo de fundo, computador)</video:title>
+      <video:description>Vista aérea do Horto da Santas, em Perre, Viana do Castelo, com a estufa e as palmeiras.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/video/hero-desktop.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/video/poster-mobile.jpg</video:thumbnail_loc>
+      <video:title>Horto da Santas - vista aérea (vídeo de fundo, telemóvel)</video:title>
+      <video:description>Vista aérea do Horto da Santas, em Perre, Viana do Castelo, com a estufa e as palmeiras.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/video/hero-mobile.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-poster.jpg</video:thumbnail_loc>
+      <video:title>Campo 6</video:title>
+      <video:description>Vista aérea dos campos de produção, Campo 6, com filas de plantas e carga de palmeiras.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Produção 2027</video:title>
+      <video:description>Interior da estufa, com plantas jovens em vasos e preparação de estacas.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Coqueiros</video:title>
+      <video:description>Arecastrum romanzoffianum, coqueiros de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-1-poster.jpg</video:thumbnail_loc>
+      <video:title>Projecto One23 Ocean Ave., Vale do Lobo</video:title>
+      <video:description>Plantação de palmeiras exemplares de grande porte no projecto One23 Ocean Ave., Vale do Lobo.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Entrega</video:title>
+      <video:description>Entrega e plantação de exemplares em pátios interiores, com grua.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Washingtonia robusta - Honi Beach, Póvoa de Varzim</video:title>
+      <video:description>Plantação de uma Washingtonia robusta de vários troncos num passadiço de madeira, em Honi Beach, Póvoa de Varzim.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Projecto Gandarinha</video:title>
+      <video:description>Árvore escultórica plantada no jardim da frente de uma casa, no projecto Gandarinha.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Obra Pinhão - Douro Vinhateiro</video:title>
+      <video:description>Barcaça com árvores e materiais a atravessar o rio Douro, na obra do Pinhão, no Douro Vinhateiro.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Quinta Montebello - Plantação</video:title>
+      <video:description>Plantação na Quinta Montebello, com uma máquina a colocar uma palmeira.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-7-poster.jpg</video:thumbnail_loc>
+      <video:title>Mega Palms - Transplante</video:title>
+      <video:description>Transplante de palmeiras de grande porte, Mega Palms.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-7.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Instalação</video:title>
+      <video:description>Instalação de um exemplar com grua, Premium Landscaping.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Bucida buceras</video:title>
+      <video:description>Bucida buceras, exemplar de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-1-poster.jpg</video:thumbnail_loc>
+      <video:title>Roystonea regia</video:title>
+      <video:description>Palmeiras Roystonea regia descarregadas com grua no horto.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Olea Calábria</video:title>
+      <video:description>Exemplar de Olea Calábria, árvore antiga esculpida.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Jubaea chilensis</video:title>
+      <video:description>Jubaea chilensis plantada com grua num contentor de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Phoenix reclinata multistem</video:title>
+      <video:description>Phoenix reclinata de vários caules, num vaso de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Livistona</video:title>
+      <video:description>Livistona num vaso de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Ceiba speciosa</video:title>
+      <video:description>Ceiba speciosa, com tronco espinhoso, num vaso de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-7-poster.jpg</video:thumbnail_loc>
+      <video:title>Loropetalum Black Pearl® - Macro Bonsai</video:title>
+      <video:description>Loropetalum Black Pearl, macro bonsai de folhagem púrpura, num vaso.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-7.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Lagerstroemia indica - Ânfora</video:title>
+      <video:description>Lagerstroemia indica em vaso ânfora, com flores cor-de-rosa.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Ficus microcarpa bonsai</video:title>
+      <video:description>Ficus microcarpa bonsai, com tronco grosso e copa podada, num vaso.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/park/park-poster.jpg</video:thumbnail_loc>
+      <video:title>The Park - Showroom</video:title>
+      <video:description>Filme do showroom The Park, com exemplares de grande porte em vasos.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/park/park-showroom.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/en/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/video/poster-desktop.jpg</video:thumbnail_loc>
+      <video:title>Horto da Santas - aerial view (background video, desktop)</video:title>
+      <video:description>Aerial view of Horto da Santas, in Perre, Viana do Castelo, with the greenhouse and palm trees.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/video/hero-desktop.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/video/poster-mobile.jpg</video:thumbnail_loc>
+      <video:title>Horto da Santas - aerial view (background video, mobile)</video:title>
+      <video:description>Aerial view of Horto da Santas, in Perre, Viana do Castelo, with the greenhouse and palm trees.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/video/hero-mobile.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-poster.jpg</video:thumbnail_loc>
+      <video:title>Campo 6</video:title>
+      <video:description>Aerial view of the production fields, Campo 6, with rows of plants and palms being loaded.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Production 2027</video:title>
+      <video:description>Inside the greenhouse, with young plants in pots and cuttings being prepared.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Coconut palms</video:title>
+      <video:description>Arecastrum romanzoffianum, large coconut palms.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-1-poster.jpg</video:thumbnail_loc>
+      <video:title>One23 Ocean Ave. project, Vale do Lobo</video:title>
+      <video:description>Planting of large specimen palms at the One23 Ocean Ave. project, Vale do Lobo.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Delivery</video:title>
+      <video:description>Delivery and planting of specimen plants in inner courtyards, using a crane.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Washingtonia robusta - Honi Beach, Póvoa de Varzim</video:title>
+      <video:description>Planting a multi-stem Washingtonia robusta on a wooden boardwalk at Honi Beach, Póvoa de Varzim.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Gandarinha project</video:title>
+      <video:description>Sculptural tree planted in the front garden of a house, Gandarinha project.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Pinhão project - Douro Valley</video:title>
+      <video:description>Barge carrying trees and materials across the Douro river, at the Pinhão project in the Douro Valley.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Quinta Montebello - Planting</video:title>
+      <video:description>Planting at Quinta Montebello, with a machine placing a palm tree.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-7-poster.jpg</video:thumbnail_loc>
+      <video:title>Mega Palms - Transplanting</video:title>
+      <video:description>Transplanting large palm trees, Mega Palms.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-7.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Installation</video:title>
+      <video:description>Installing a specimen plant with a crane, Premium Landscaping.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Bucida buceras</video:title>
+      <video:description>Bucida buceras, large specimen.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-1-poster.jpg</video:thumbnail_loc>
+      <video:title>Roystonea regia</video:title>
+      <video:description>Roystonea regia palms unloaded with a crane at the nursery.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Olea Calábria</video:title>
+      <video:description>Olea Calábria specimen, an old sculpted tree.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Jubaea chilensis</video:title>
+      <video:description>Jubaea chilensis planted with a crane in a large container.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Phoenix reclinata multistem</video:title>
+      <video:description>Multi-stem Phoenix reclinata in a large pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Livistona</video:title>
+      <video:description>Livistona in a large pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Ceiba speciosa</video:title>
+      <video:description>Ceiba speciosa, with its spiny trunk, in a large pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-7-poster.jpg</video:thumbnail_loc>
+      <video:title>Loropetalum Black Pearl® - Macro Bonsai</video:title>
+      <video:description>Loropetalum Black Pearl, a purple-leaved macro bonsai in a pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-7.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Lagerstroemia indica - Amphora</video:title>
+      <video:description>Lagerstroemia indica in an amphora pot, with pink flowers.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Ficus microcarpa bonsai</video:title>
+      <video:description>Ficus microcarpa bonsai, with a thick trunk and pruned crown, in a pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/park/park-poster.jpg</video:thumbnail_loc>
+      <video:title>The Park - Showroom</video:title>
+      <video:description>Film of The Park showroom, with large specimen plants in pots.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/park/park-showroom.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/plantas-ornamentais/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/plantas-ornamentais/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/ornamental-plants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/plantas-ornamentais/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-poster.jpg</video:thumbnail_loc>
+      <video:title>Campo 6</video:title>
+      <video:description>Vista aérea dos campos de produção, Campo 6, com filas de plantas e carga de palmeiras.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Produção 2027</video:title>
+      <video:description>Interior da estufa, com plantas jovens em vasos e preparação de estacas.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Coqueiros</video:title>
+      <video:description>Arecastrum romanzoffianum, coqueiros de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/en/ornamental-plants/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/plantas-ornamentais/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/ornamental-plants/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/plantas-ornamentais/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-poster.jpg</video:thumbnail_loc>
+      <video:title>Campo 6</video:title>
+      <video:description>Aerial view of the production fields, Campo 6, with rows of plants and palms being loaded.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Production 2027</video:title>
+      <video:description>Inside the greenhouse, with young plants in pots and cuttings being prepared.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Coconut palms</video:title>
+      <video:description>Arecastrum romanzoffianum, large coconut palms.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/palmeiras/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/palmeiras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/palm-trees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/palmeiras/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Jubaea chilensis</video:title>
+      <video:description>Jubaea chilensis plantada com grua num contentor de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Phoenix reclinata multistem</video:title>
+      <video:description>Phoenix reclinata de vários caules, num vaso de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Livistona</video:title>
+      <video:description>Livistona num vaso de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/en/palm-trees/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/palmeiras/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/palm-trees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/palmeiras/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Jubaea chilensis</video:title>
+      <video:description>Jubaea chilensis planted with a crane in a large container.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Phoenix reclinata multistem</video:title>
+      <video:description>Multi-stem Phoenix reclinata in a large pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Livistona</video:title>
+      <video:description>Livistona in a large pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/arvores-de-grande-porte/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/arvores-de-grande-porte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/large-trees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/arvores-de-grande-porte/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Ceiba speciosa</video:title>
+      <video:description>Ceiba speciosa, com tronco espinhoso, num vaso de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Lagerstroemia indica - Ânfora</video:title>
+      <video:description>Lagerstroemia indica em vaso ânfora, com flores cor-de-rosa.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Ficus microcarpa bonsai</video:title>
+      <video:description>Ficus microcarpa bonsai, com tronco grosso e copa podada, num vaso.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/en/large-trees/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/arvores-de-grande-porte/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/large-trees/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/arvores-de-grande-porte/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Ceiba speciosa</video:title>
+      <video:description>Ceiba speciosa, with its spiny trunk, in a large pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Lagerstroemia indica - Amphora</video:title>
+      <video:description>Lagerstroemia indica in an amphora pot, with pink flowers.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Ficus microcarpa bonsai</video:title>
+      <video:description>Ficus microcarpa bonsai, with a thick trunk and pruned crown, in a pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/paisagismo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/paisagismo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/landscaping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/paisagismo/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Washingtonia robusta - Honi Beach, Póvoa de Varzim</video:title>
+      <video:description>Plantação de uma Washingtonia robusta de vários troncos num passadiço de madeira, em Honi Beach, Póvoa de Varzim.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Obra Pinhão - Douro Vinhateiro</video:title>
+      <video:description>Barcaça com árvores e materiais a atravessar o rio Douro, na obra do Pinhão, no Douro Vinhateiro.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Entrega</video:title>
+      <video:description>Entrega e plantação de exemplares em pátios interiores, com grua.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/en/landscaping/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/paisagismo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/landscaping/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/paisagismo/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Washingtonia robusta - Honi Beach, Póvoa de Varzim</video:title>
+      <video:description>Planting a multi-stem Washingtonia robusta on a wooden boardwalk at Honi Beach, Póvoa de Varzim.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Pinhão project - Douro Valley</video:title>
+      <video:description>Barge carrying trees and materials across the Douro river, at the Pinhão project in the Douro Valley.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Delivery</video:title>
+      <video:description>Delivery and planting of specimen plants in inner courtyards, using a crane.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/plantas-para-obras-de-paisagismo/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/plantas-para-obras-de-paisagismo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/plants-for-landscaping-projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/plantas-para-obras-de-paisagismo/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Washingtonia robusta - Honi Beach, Póvoa de Varzim</video:title>
+      <video:description>Plantação de uma Washingtonia robusta de vários troncos num passadiço de madeira, em Honi Beach, Póvoa de Varzim.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Obra Pinhão - Douro Vinhateiro</video:title>
+      <video:description>Barcaça com árvores e materiais a atravessar o rio Douro, na obra do Pinhão, no Douro Vinhateiro.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Entrega</video:title>
+      <video:description>Entrega e plantação de exemplares em pátios interiores, com grua.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/en/plants-for-landscaping-projects/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/plantas-para-obras-de-paisagismo/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/plants-for-landscaping-projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/plantas-para-obras-de-paisagismo/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Washingtonia robusta - Honi Beach, Póvoa de Varzim</video:title>
+      <video:description>Planting a multi-stem Washingtonia robusta on a wooden boardwalk at Honi Beach, Póvoa de Varzim.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Pinhão project - Douro Valley</video:title>
+      <video:description>Barge carrying trees and materials across the Douro river, at the Pinhão project in the Douro Valley.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Delivery</video:title>
+      <video:description>Delivery and planting of specimen plants in inner courtyards, using a crane.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/profissionais/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/profissionais/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/trade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/profissionais/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-poster.jpg</video:thumbnail_loc>
+      <video:title>Campo 6</video:title>
+      <video:description>Vista aérea dos campos de produção, Campo 6, com filas de plantas e carga de palmeiras.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-1-poster.jpg</video:thumbnail_loc>
+      <video:title>Roystonea regia</video:title>
+      <video:description>Palmeiras Roystonea regia descarregadas com grua no horto.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/park/park-poster.jpg</video:thumbnail_loc>
+      <video:title>The Park - Showroom</video:title>
+      <video:description>Filme do showroom The Park, com exemplares de grande porte em vasos.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/park/park-showroom.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/en/trade/</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/profissionais/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/trade/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/profissionais/"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-poster.jpg</video:thumbnail_loc>
+      <video:title>Campo 6</video:title>
+      <video:description>Aerial view of the production fields, Campo 6, with rows of plants and palms being loaded.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-1-poster.jpg</video:thumbnail_loc>
+      <video:title>Roystonea regia</video:title>
+      <video:description>Roystonea regia palms unloaded with a crane at the nursery.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/park/park-poster.jpg</video:thumbnail_loc>
+      <video:title>The Park - Showroom</video:title>
+      <video:description>Film of The Park showroom, with large specimen plants in pots.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/park/park-showroom.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/videos.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/videos.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/video/poster-desktop.jpg</video:thumbnail_loc>
+      <video:title>Horto da Santas - vista aérea (vídeo de fundo, computador)</video:title>
+      <video:description>Vista aérea do Horto da Santas, em Perre, Viana do Castelo, com a estufa e as palmeiras.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/video/hero-desktop.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/video/poster-mobile.jpg</video:thumbnail_loc>
+      <video:title>Horto da Santas - vista aérea (vídeo de fundo, telemóvel)</video:title>
+      <video:description>Vista aérea do Horto da Santas, em Perre, Viana do Castelo, com a estufa e as palmeiras.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/video/hero-mobile.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-poster.jpg</video:thumbnail_loc>
+      <video:title>Campo 6</video:title>
+      <video:description>Vista aérea dos campos de produção, Campo 6, com filas de plantas e carga de palmeiras.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Produção 2027</video:title>
+      <video:description>Interior da estufa, com plantas jovens em vasos e preparação de estacas.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Coqueiros</video:title>
+      <video:description>Arecastrum romanzoffianum, coqueiros de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-1-poster.jpg</video:thumbnail_loc>
+      <video:title>Projecto One23 Ocean Ave., Vale do Lobo</video:title>
+      <video:description>Plantação de palmeiras exemplares de grande porte no projecto One23 Ocean Ave., Vale do Lobo.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Entrega</video:title>
+      <video:description>Entrega e plantação de exemplares em pátios interiores, com grua.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Washingtonia robusta - Honi Beach, Póvoa de Varzim</video:title>
+      <video:description>Plantação de uma Washingtonia robusta de vários troncos num passadiço de madeira, em Honi Beach, Póvoa de Varzim.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Projecto Gandarinha</video:title>
+      <video:description>Árvore escultórica plantada no jardim da frente de uma casa, no projecto Gandarinha.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Obra Pinhão - Douro Vinhateiro</video:title>
+      <video:description>Barcaça com árvores e materiais a atravessar o rio Douro, na obra do Pinhão, no Douro Vinhateiro.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Quinta Montebello - Plantação</video:title>
+      <video:description>Plantação na Quinta Montebello, com uma máquina a colocar uma palmeira.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-7-poster.jpg</video:thumbnail_loc>
+      <video:title>Mega Palms - Transplante</video:title>
+      <video:description>Transplante de palmeiras de grande porte, Mega Palms.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-7.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Instalação</video:title>
+      <video:description>Instalação de um exemplar com grua, Premium Landscaping.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Bucida buceras</video:title>
+      <video:description>Bucida buceras, exemplar de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-1-poster.jpg</video:thumbnail_loc>
+      <video:title>Roystonea regia</video:title>
+      <video:description>Palmeiras Roystonea regia descarregadas com grua no horto.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Olea Calábria</video:title>
+      <video:description>Exemplar de Olea Calábria, árvore antiga esculpida.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Jubaea chilensis</video:title>
+      <video:description>Jubaea chilensis plantada com grua num contentor de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Phoenix reclinata multistem</video:title>
+      <video:description>Phoenix reclinata de vários caules, num vaso de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Livistona</video:title>
+      <video:description>Livistona num vaso de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Ceiba speciosa</video:title>
+      <video:description>Ceiba speciosa, com tronco espinhoso, num vaso de grande porte.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-7-poster.jpg</video:thumbnail_loc>
+      <video:title>Loropetalum Black Pearl® - Macro Bonsai</video:title>
+      <video:description>Loropetalum Black Pearl, macro bonsai de folhagem púrpura, num vaso.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-7.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Lagerstroemia indica - Ânfora</video:title>
+      <video:description>Lagerstroemia indica em vaso ânfora, com flores cor-de-rosa.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Ficus microcarpa bonsai</video:title>
+      <video:description>Ficus microcarpa bonsai, com tronco grosso e copa podada, num vaso.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/park/park-poster.jpg</video:thumbnail_loc>
+      <video:title>The Park - Showroom</video:title>
+      <video:description>Filme do showroom The Park, com exemplares de grande porte em vasos.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/park/park-showroom.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/en/videos.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/videos.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/videos.html"/>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/video/poster-desktop.jpg</video:thumbnail_loc>
+      <video:title>Horto da Santas - aerial view (background video, desktop)</video:title>
+      <video:description>Aerial view of Horto da Santas, in Perre, Viana do Castelo, with the greenhouse and palm trees.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/video/hero-desktop.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/video/poster-mobile.jpg</video:thumbnail_loc>
+      <video:title>Horto da Santas - aerial view (background video, mobile)</video:title>
+      <video:description>Aerial view of Horto da Santas, in Perre, Viana do Castelo, with the greenhouse and palm trees.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/video/hero-mobile.mp4</video:content_loc>
+      <video:duration>13</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-poster.jpg</video:thumbnail_loc>
+      <video:title>Campo 6</video:title>
+      <video:description>Aerial view of the production fields, Campo 6, with rows of plants and palms being loaded.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Production 2027</video:title>
+      <video:description>Inside the greenhouse, with young plants in pots and cuttings being prepared.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/producao/producao-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Coconut palms</video:title>
+      <video:description>Arecastrum romanzoffianum, large coconut palms.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/producao/producao-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-1-poster.jpg</video:thumbnail_loc>
+      <video:title>One23 Ocean Ave. project, Vale do Lobo</video:title>
+      <video:description>Planting of large specimen palms at the One23 Ocean Ave. project, Vale do Lobo.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Delivery</video:title>
+      <video:description>Delivery and planting of specimen plants in inner courtyards, using a crane.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Washingtonia robusta - Honi Beach, Póvoa de Varzim</video:title>
+      <video:description>Planting a multi-stem Washingtonia robusta on a wooden boardwalk at Honi Beach, Póvoa de Varzim.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Gandarinha project</video:title>
+      <video:description>Sculptural tree planted in the front garden of a house, Gandarinha project.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Pinhão project - Douro Valley</video:title>
+      <video:description>Barge carrying trees and materials across the Douro river, at the Pinhão project in the Douro Valley.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Quinta Montebello - Planting</video:title>
+      <video:description>Planting at Quinta Montebello, with a machine placing a palm tree.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-7-poster.jpg</video:thumbnail_loc>
+      <video:title>Mega Palms - Transplanting</video:title>
+      <video:description>Transplanting large palm trees, Mega Palms.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-7.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Premium Landscaping - Installation</video:title>
+      <video:description>Installing a specimen plant with a crane, Premium Landscaping.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/obras/obras-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Bucida buceras</video:title>
+      <video:description>Bucida buceras, large specimen.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/obras/obras-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-1-poster.jpg</video:thumbnail_loc>
+      <video:title>Roystonea regia</video:title>
+      <video:description>Roystonea regia palms unloaded with a crane at the nursery.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-1.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-2-poster.jpg</video:thumbnail_loc>
+      <video:title>Olea Calábria</video:title>
+      <video:description>Olea Calábria specimen, an old sculpted tree.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-2.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-3-poster.jpg</video:thumbnail_loc>
+      <video:title>Jubaea chilensis</video:title>
+      <video:description>Jubaea chilensis planted with a crane in a large container.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-3.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-4-poster.jpg</video:thumbnail_loc>
+      <video:title>Phoenix reclinata multistem</video:title>
+      <video:description>Multi-stem Phoenix reclinata in a large pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-4.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-5-poster.jpg</video:thumbnail_loc>
+      <video:title>Livistona</video:title>
+      <video:description>Livistona in a large pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-5.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-6-poster.jpg</video:thumbnail_loc>
+      <video:title>Ceiba speciosa</video:title>
+      <video:description>Ceiba speciosa, with its spiny trunk, in a large pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-6.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-7-poster.jpg</video:thumbnail_loc>
+      <video:title>Loropetalum Black Pearl® - Macro Bonsai</video:title>
+      <video:description>Loropetalum Black Pearl, a purple-leaved macro bonsai in a pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-7.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-8-poster.jpg</video:thumbnail_loc>
+      <video:title>Lagerstroemia indica - Amphora</video:title>
+      <video:description>Lagerstroemia indica in an amphora pot, with pink flowers.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-8.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/exemplares/exemplares-9-poster.jpg</video:thumbnail_loc>
+      <video:title>Ficus microcarpa bonsai</video:title>
+      <video:description>Ficus microcarpa bonsai, with a thick trunk and pruned crown, in a pot.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/exemplares/exemplares-9.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
+    <video:video>
+      <video:thumbnail_loc>https://www.hortodasantas.pt/park/park-poster.jpg</video:thumbnail_loc>
+      <video:title>The Park - Showroom</video:title>
+      <video:description>Film of The Park showroom, with large specimen plants in pots.</video:description>
+      <video:content_loc>https://www.hortodasantas.pt/park/park-showroom.mp4</video:content_loc>
+      <video:duration>30</video:duration>
+      <video:publication_date>2026-12-17T17:05:04+00:00</video:publication_date>
+      <video:family_friendly>yes</video:family_friendly>
+    </video:video>
   </url>
 </urlset>

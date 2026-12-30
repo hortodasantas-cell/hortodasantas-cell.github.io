@@ -4,13 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Horto da Santas | Produtor de plantas ornamentais</title>
-  <meta name="description" content="Produtor de plantas ornamentais em Perre, Viana do Castelo. Pequeno e grande porte, palmeiras e exemplares para obras de paisagismo e jardinagem.">
+  <meta name="description" content="Produtor de plantas ornamentais em Viana do Castelo e no Minho: plantas de pequeno e grande porte, palmeiras e exemplares para obras de paisagismo.">
   <meta name="robots" content="index, follow">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
   <meta name="format-detection" content="telephone=no">
   <meta name="application-name" content="Horto da Santas">
   <meta name="apple-mobile-web-app-title" content="Horto da Santas">
+  <link rel="alternate" hreflang="pt-PT" href="https://www.hortodasantas.pt/">
+  <link rel="alternate" hreflang="en" href="https://www.hortodasantas.pt/en/">
+  <link rel="alternate" hreflang="x-default" href="https://www.hortodasantas.pt/">
   <link rel="canonical" href="https://www.hortodasantas.pt/">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="icon" href="favicon.ico" sizes="48x48">
@@ -25,7 +28,7 @@
   <meta property="og:site_name" content="Horto da Santas">
   <meta property="og:url" content="https://www.hortodasantas.pt/">
   <meta property="og:title" content="Horto da Santas | Produtor de plantas ornamentais">
-  <meta property="og:description" content="Produtor de plantas ornamentais em Perre, Viana do Castelo. Pequeno e grande porte, palmeiras e exemplares para obras de paisagismo e jardinagem.">
+  <meta property="og:description" content="Produtor de plantas ornamentais em Viana do Castelo e no Minho: plantas de pequeno e grande porte, palmeiras e exemplares para obras de paisagismo.">
   <meta property="og:image" content="https://www.hortodasantas.pt/og-image.png">
   <meta property="og:image:alt" content="Logótipo Horto da Santas">
   <meta property="og:image:type" content="image/png">
@@ -33,7 +36,7 @@
   <meta property="og:image:height" content="630">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Horto da Santas | Produtor de plantas ornamentais">
-  <meta name="twitter:description" content="Produtor de plantas ornamentais em Perre, Viana do Castelo. Pequeno e grande porte, palmeiras e exemplares para obras de paisagismo e jardinagem.">
+  <meta name="twitter:description" content="Produtor de plantas ornamentais em Viana do Castelo e no Minho: plantas de pequeno e grande porte, palmeiras e exemplares para obras de paisagismo.">
   <meta name="twitter:image" content="https://www.hortodasantas.pt/og-image.png">
   <meta name="twitter:image:alt" content="Logótipo Horto da Santas">
   <script type="application/ld+json">
@@ -82,7 +85,7 @@
           "caption": "Alameda relvada do showroom The Park, com árvores em vasos de grande porte"
         }
       ],
-      "description": "Produtor de plantas ornamentais em Perre, Viana do Castelo. Pequeno e grande porte, palmeiras e exemplares para obras de paisagismo e jardinagem. Entregas ao domicílio.",
+      "description": "Produtor de plantas ornamentais em Viana do Castelo e no Minho: plantas de pequeno e grande porte, palmeiras e exemplares para obras de paisagismo. Entregas ao domicílio.",
       "slogan": "More than plants",
       "address": {
         "@type": "PostalAddress",
@@ -174,7 +177,8 @@
       "sameAs": [
         "https://www.instagram.com/hortodasantas/",
         "https://www.facebook.com/hortodasantas",
-        "https://hortodasantas.olx.pt"
+        "https://hortodasantas.olx.pt",
+        "https://wa.me/351915982897"
       ],
       "email": "hortodasantas@gmail.com",
       "openingHoursSpecification": [
@@ -1096,7 +1100,538 @@
       .js .reveal,
       .js .reveal.is-in { opacity: 1; transform: none; transition: none; }
     }
+
+    /* Pré-visualização SEO: seletor de idioma, ligações às páginas por tema e páginas novas */
+    .lang-switch {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-family: var(--display);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      white-space: nowrap;
+    }
+    .lang-switch a { color: inherit; text-decoration: none; opacity: 0.75; }
+    .lang-switch a[aria-current="true"] { color: var(--lime); opacity: 1; }
+    .lang-switch a:hover { opacity: 1; text-decoration: underline; text-decoration-color: var(--lime); text-underline-offset: 0.22em; }
+    .lang-switch span { opacity: 0.5; }
+
+    .temas {
+      width: min(100% - 2.7rem, 76rem);
+      margin: 0 auto;
+      padding: 0.25rem 0 clamp(3rem, 7vw, 5rem);
+    }
+    .temas-copy {
+      max-width: 42rem;
+      margin: 0 auto clamp(1.5rem, 3vw, 2.25rem);
+      text-align: center;
+    }
+    .temas-copy h2 { margin-bottom: 0.7rem; }
+    .temas-copy p:last-child { max-width: 38rem; margin: 0 auto; color: var(--muted); }
+    .tema-grid {
+      display: grid;
+      gap: 1.25rem;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .tema-card {
+      display: block;
+      overflow: hidden;
+      border-radius: 1.25rem;
+      background: #0e0e0e;
+      border: 1px solid rgba(168, 207, 69, 0.35);
+      color: var(--light);
+      text-decoration: none;
+    }
+    .tema-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      transition: transform 0.6s ease;
+    }
+    .tema-card:hover img { transform: scale(1.04); }
+    .tema-card span {
+      display: block;
+      padding: 0.8rem 0.9rem 0.95rem;
+      font-family: var(--display);
+      font-size: 0.98rem;
+      font-weight: 700;
+      line-height: 1.25;
+    }
+    .tema-card:hover span { color: var(--lime); }
+    .tema-card:focus-visible { outline: 3px solid var(--lime); outline-offset: 3px; }
+
+    .page-head {
+      width: min(100% - 2.7rem, 46rem);
+      margin: 0 auto;
+      padding: calc(4.25rem + clamp(3rem, 8vw, 5.5rem)) 0 clamp(2rem, 5vw, 3.5rem);
+      text-align: center;
+    }
+    .page-head .eyebrow { color: var(--light); }
+    .page-head h1 {
+      width: auto;
+      margin: 0 0 1rem;
+      font-size: clamp(2rem, 4.6vw, 3.6rem);
+      text-wrap: balance;
+    }
+    .page-head .lead { font-size: clamp(1.15rem, 2vw, 1.5rem); }
+    .page-figure {
+      width: min(100% - 2.7rem, 30rem);
+      margin: 0 auto clamp(2.5rem, 6vw, 4rem);
+    }
+    .page-figure img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+      border-radius: 1.25rem;
+    }
+    .page-figure.wide { width: min(100% - 2.7rem, 60rem); }
+    .page-figure.wide img { aspect-ratio: 16 / 10; }
+    .page-figure figcaption { margin-top: 0.75rem; color: var(--muted); font-size: 0.95rem; text-align: center; }
+    .page-text {
+      width: min(100% - 2.7rem, 44rem);
+      margin: 0 auto;
+      padding: 0 0 clamp(2.5rem, 6vw, 4rem);
+    }
+    .page-text h2 { margin-top: 2.2rem; }
+    .page-text h2:first-child { margin-top: 0; }
+    .page-text p { margin: 0 0 1rem; color: var(--muted); }
+    .page-text ul { margin: 0 0 1rem; padding-left: 1.2rem; color: var(--muted); }
+    .page-text li { margin-bottom: 0.35rem; }
+    .page-text li::marker { color: var(--lime); }
+    .page-text a { color: var(--lime); text-underline-offset: 0.18em; }
+    .page-text em { color: var(--light); }
+    .page-actions { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-top: 1.6rem; }
+    .footer-links { margin: 0.2rem auto 0.6rem; }
+    .footer-links a { margin: 0 0.15rem; }
+
+    @media (min-width: 800px) {
+      .temas { width: min(100% - 5rem, 76rem); }
+      .tema-grid { grid-template-columns: repeat(5, minmax(0, 1fr)); gap: clamp(0.85rem, 1.6vw, 1.5rem); }
+    }
+    @media (max-width: 420px) {
+      .site-nav { gap: 0.7rem; }
+      .site-header { padding-inline: 0.9rem; }
+    }
   </style>
+
+  <script type="application/ld+json" data-videos>
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-hero-desktop",
+      "name": "Horto da Santas - vista aérea (vídeo de fundo, computador)",
+      "description": "Vista aérea do Horto da Santas, em Perre, Viana do Castelo, com a estufa e as palmeiras.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/video/poster-desktop.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT13S",
+      "contentUrl": "https://www.hortodasantas.pt/video/hero-desktop.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-hero-mobile",
+      "name": "Horto da Santas - vista aérea (vídeo de fundo, telemóvel)",
+      "description": "Vista aérea do Horto da Santas, em Perre, Viana do Castelo, com a estufa e as palmeiras.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/video/poster-mobile.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT13S",
+      "contentUrl": "https://www.hortodasantas.pt/video/hero-mobile.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-campo-6",
+      "name": "Campo 6",
+      "description": "Vista aérea dos campos de produção, Campo 6, com filas de plantas e carga de palmeiras.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/producao/producao-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/producao/producao.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-producao-2027",
+      "name": "Produção 2027",
+      "description": "Interior da estufa, com plantas jovens em vasos e preparação de estacas.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/producao/producao-2-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/producao/producao-2.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-coqueiros",
+      "name": "Coqueiros",
+      "description": "Arecastrum romanzoffianum, coqueiros de grande porte.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/producao/producao-3-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/producao/producao-3.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-obra-one23",
+      "name": "Projecto One23 Ocean Ave., Vale do Lobo",
+      "description": "Plantação de palmeiras exemplares de grande porte no projecto One23 Ocean Ave., Vale do Lobo.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/obras/obras-1-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/obras/obras-1.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-obra-premium-entrega",
+      "name": "Premium Landscaping - Entrega",
+      "description": "Entrega e plantação de exemplares em pátios interiores, com grua.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/obras/obras-2-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/obras/obras-2.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-obra-washingtonia",
+      "name": "Washingtonia robusta - Honi Beach, Póvoa de Varzim",
+      "description": "Plantação de uma Washingtonia robusta de vários troncos num passadiço de madeira, em Honi Beach, Póvoa de Varzim.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/obras/obras-3-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/obras/obras-3.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-obra-gandarinha",
+      "name": "Projecto Gandarinha",
+      "description": "Árvore escultórica plantada no jardim da frente de uma casa, no projecto Gandarinha.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/obras/obras-4-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/obras/obras-4.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-obra-pinhao",
+      "name": "Obra Pinhão - Douro Vinhateiro",
+      "description": "Barcaça com árvores e materiais a atravessar o rio Douro, na obra do Pinhão, no Douro Vinhateiro.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/obras/obras-5-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/obras/obras-5.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-obra-montebello",
+      "name": "Quinta Montebello - Plantação",
+      "description": "Plantação na Quinta Montebello, com uma máquina a colocar uma palmeira.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/obras/obras-6-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/obras/obras-6.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-obra-mega-palms",
+      "name": "Mega Palms - Transplante",
+      "description": "Transplante de palmeiras de grande porte, Mega Palms.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/obras/obras-7-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/obras/obras-7.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-obra-premium-instalacao",
+      "name": "Premium Landscaping - Instalação",
+      "description": "Instalação de um exemplar com grua, Premium Landscaping.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/obras/obras-8-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/obras/obras-8.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-obra-bucida",
+      "name": "Bucida buceras",
+      "description": "Bucida buceras, exemplar de grande porte.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/obras/obras-9-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/obras/obras-9.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-roystonea-regia",
+      "name": "Roystonea regia",
+      "description": "Palmeiras Roystonea regia descarregadas com grua no horto.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/exemplares/exemplares-1-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/exemplares/exemplares-1.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-olea-calabria",
+      "name": "Olea Calábria",
+      "description": "Exemplar de Olea Calábria, árvore antiga esculpida.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/exemplares/exemplares-2-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/exemplares/exemplares-2.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-jubaea-chilensis",
+      "name": "Jubaea chilensis",
+      "description": "Jubaea chilensis plantada com grua num contentor de grande porte.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/exemplares/exemplares-3-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/exemplares/exemplares-3.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-phoenix-reclinata",
+      "name": "Phoenix reclinata multistem",
+      "description": "Phoenix reclinata de vários caules, num vaso de grande porte.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/exemplares/exemplares-4-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/exemplares/exemplares-4.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-livistona",
+      "name": "Livistona",
+      "description": "Livistona num vaso de grande porte.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/exemplares/exemplares-5-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/exemplares/exemplares-5.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-ceiba-speciosa",
+      "name": "Ceiba speciosa",
+      "description": "Ceiba speciosa, com tronco espinhoso, num vaso de grande porte.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/exemplares/exemplares-6-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/exemplares/exemplares-6.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-loropetalum",
+      "name": "Loropetalum Black Pearl® - Macro Bonsai",
+      "description": "Loropetalum Black Pearl, macro bonsai de folhagem púrpura, num vaso.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/exemplares/exemplares-7-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/exemplares/exemplares-7.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-lagerstroemia",
+      "name": "Lagerstroemia indica - Ânfora",
+      "description": "Lagerstroemia indica em vaso ânfora, com flores cor-de-rosa.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/exemplares/exemplares-8-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/exemplares/exemplares-8.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-ficus-bonsai",
+      "name": "Ficus microcarpa bonsai",
+      "description": "Ficus microcarpa bonsai, com tronco grosso e copa podada, num vaso.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/exemplares/exemplares-9-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/exemplares/exemplares-9.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://www.hortodasantas.pt/#video-the-park",
+      "name": "The Park - Showroom",
+      "description": "Filme do showroom The Park, com exemplares de grande porte em vasos.",
+      "thumbnailUrl": [
+        "https://www.hortodasantas.pt/park/park-poster.jpg"
+      ],
+      "uploadDate": "2026-12-17T17:05:04+00:00",
+      "duration": "PT30S",
+      "contentUrl": "https://www.hortodasantas.pt/park/park-showroom.mp4",
+      "inLanguage": "pt-PT",
+      "publisher": {
+        "@id": "https://www.hortodasantas.pt/#business"
+      },
+      "sameAs": "https://www.instagram.com/hortodasantas/"
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <a class="skip" href="#conteudo">Saltar para o conteúdo</a>
@@ -1114,10 +1649,12 @@
         <a href="#the-park">The Park - Showroom</a>
         <a href="#exemplares">Exemplares</a>
         <a href="#contacto">Contacto</a>
+        <a href="/videos.html">Vídeos</a>
       </div>
       <a href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre num novo separador)</span></a>
       <a href="https://wa.me/351915982897" target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (abre num novo separador)</span></a>
     </nav>
+    <div class="lang-switch" data-nosnippet><a href="/" lang="pt-PT" hreflang="pt-PT" aria-current="true">PT</a><span aria-hidden="true">|</span><a href="/en/" lang="en" hreflang="en" aria-label="English version">EN</a></div>
   </header>
 
   <section class="hero">
@@ -1153,10 +1690,10 @@
     <div class="film-row">
       <figure class="obra">
         <div class="park-player">
-          <video id="producao-film" class="park-film story-film" controls playsinline muted preload="none" data-poster="producao/producao-poster.jpg" width="540" height="960" aria-label="Vista aérea dos campos de produção, Campo 6, com filas de plantas e carga de palmeiras">
+          <video poster="producao/producao-poster.jpg" id="producao-film" class="park-film story-film" controls playsinline muted preload="none" data-poster="producao/producao-poster.jpg" width="540" height="960" aria-label="Vista aérea dos campos de produção, Campo 6, com filas de plantas e carga de palmeiras">
             <source src="producao/producao.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="producao-film">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="producao-film">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1165,10 +1702,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="producao-film-2" class="park-film story-film" controls playsinline muted preload="none" data-poster="producao/producao-2-poster.jpg" width="540" height="960" aria-label="Interior da estufa, com plantas jovens em vasos e preparação de estacas">
+          <video poster="producao/producao-2-poster.jpg" id="producao-film-2" class="park-film story-film" controls playsinline muted preload="none" data-poster="producao/producao-2-poster.jpg" width="540" height="960" aria-label="Interior da estufa, com plantas jovens em vasos e preparação de estacas">
             <source src="producao/producao-2.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="producao-film-2">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="producao-film-2">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1177,10 +1714,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="producao-film-3" class="park-film story-film" controls playsinline muted preload="none" data-poster="producao/producao-3-poster.jpg" width="540" height="960" aria-label="Arecastrum romanzoffianum, coqueiros de grande porte">
+          <video poster="producao/producao-3-poster.jpg" id="producao-film-3" class="park-film story-film" controls playsinline muted preload="none" data-poster="producao/producao-3-poster.jpg" width="540" height="960" aria-label="Arecastrum romanzoffianum, coqueiros de grande porte">
             <source src="producao/producao-3.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="producao-film-3">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="producao-film-3">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1205,10 +1742,10 @@
     <div class="obras-stage">
       <figure class="obra">
         <div class="park-player">
-          <video id="obra-1" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-1-poster.jpg" width="540" height="960" aria-label="Plantação de palmeiras de grande porte no projecto One23 Ocean Ave., Vale do Lobo">
+          <video poster="obras/obras-1-poster.jpg" id="obra-1" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-1-poster.jpg" width="540" height="960" aria-label="Plantação de palmeiras de grande porte no projecto One23 Ocean Ave., Vale do Lobo">
             <source src="obras/obras-1.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-1">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-1">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1218,10 +1755,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="obra-2" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-2-poster.jpg" width="540" height="960" aria-label="Entrega e plantação de exemplares em pátios interiores, com grua">
+          <video poster="obras/obras-2-poster.jpg" id="obra-2" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-2-poster.jpg" width="540" height="960" aria-label="Entrega e plantação de exemplares em pátios interiores, com grua">
             <source src="obras/obras-2.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-2">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-2">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1231,10 +1768,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="obra-3" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-3-poster.jpg" width="540" height="960" aria-label="Plantação de uma Washingtonia robusta de vários troncos num passadiço de madeira, em Honi Beach, Póvoa de Varzim">
+          <video poster="obras/obras-3-poster.jpg" id="obra-3" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-3-poster.jpg" width="540" height="960" aria-label="Plantação de uma Washingtonia robusta de vários troncos num passadiço de madeira, em Honi Beach, Póvoa de Varzim">
             <source src="obras/obras-3.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-3">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-3">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1243,10 +1780,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="obra-4" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-4-poster.jpg" width="540" height="960" aria-label="Árvore escultórica plantada no jardim da frente de uma casa, no projecto Gandarinha">
+          <video poster="obras/obras-4-poster.jpg" id="obra-4" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-4-poster.jpg" width="540" height="960" aria-label="Árvore escultórica plantada no jardim da frente de uma casa, no projecto Gandarinha">
             <source src="obras/obras-4.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-4">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-4">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1255,10 +1792,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="obra-5" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-5-poster.jpg" width="540" height="960" aria-label="Barcaça com árvores e materiais a atravessar o rio Douro, na obra do Pinhão">
+          <video poster="obras/obras-5-poster.jpg" id="obra-5" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-5-poster.jpg" width="540" height="960" aria-label="Barcaça com árvores e materiais a atravessar o rio Douro, na obra do Pinhão">
             <source src="obras/obras-5.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-5">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-5">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1267,10 +1804,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="obra-6" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-6-poster.jpg" width="540" height="960" aria-label="Plantação na Quinta Montebello, com uma máquina a colocar uma palmeira">
+          <video poster="obras/obras-6-poster.jpg" id="obra-6" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-6-poster.jpg" width="540" height="960" aria-label="Plantação na Quinta Montebello, com uma máquina a colocar uma palmeira">
             <source src="obras/obras-6.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-6">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-6">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1279,10 +1816,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="obra-7" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-7-poster.jpg" width="540" height="960" aria-label="Transplante de palmeiras de grande porte, Mega Palms">
+          <video poster="obras/obras-7-poster.jpg" id="obra-7" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-7-poster.jpg" width="540" height="960" aria-label="Transplante de palmeiras de grande porte, Mega Palms">
             <source src="obras/obras-7.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-7">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-7">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1291,10 +1828,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="obra-8" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-8-poster.jpg" width="540" height="960" aria-label="Instalação de um exemplar com grua, Premium Landscaping">
+          <video poster="obras/obras-8-poster.jpg" id="obra-8" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-8-poster.jpg" width="540" height="960" aria-label="Instalação de um exemplar com grua, Premium Landscaping">
             <source src="obras/obras-8.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-8">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-8">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1303,10 +1840,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="obra-9" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-9-poster.jpg" width="540" height="960" aria-label="Bucida buceras, exemplar de grande porte">
+          <video poster="obras/obras-9-poster.jpg" id="obra-9" class="park-film story-film" controls playsinline muted preload="none" data-poster="obras/obras-9-poster.jpg" width="540" height="960" aria-label="Bucida buceras, exemplar de grande porte">
             <source src="obras/obras-9.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-9">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="obra-9">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1325,10 +1862,10 @@
     <div class="film-row">
       <figure class="obra">
         <div class="park-player">
-          <video id="exemplar-film-1" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-1-poster.jpg" width="540" height="960" aria-label="Palmeiras Roystonea regia descarregadas com grua no horto">
+          <video poster="exemplares/exemplares-1-poster.jpg" id="exemplar-film-1" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-1-poster.jpg" width="540" height="960" aria-label="Palmeiras Roystonea regia descarregadas com grua no horto">
             <source src="exemplares/exemplares-1.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-1">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-1">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1337,10 +1874,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="exemplar-film-2" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-2-poster.jpg" width="540" height="960" aria-label="Exemplar de Olea Calábria, árvore antiga esculpida">
+          <video poster="exemplares/exemplares-2-poster.jpg" id="exemplar-film-2" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-2-poster.jpg" width="540" height="960" aria-label="Exemplar de Olea Calábria, árvore antiga esculpida">
             <source src="exemplares/exemplares-2.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-2">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-2">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1349,10 +1886,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="exemplar-film-3" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-3-poster.jpg" width="540" height="960" aria-label="Jubaea chilensis plantada com grua num contentor de grande porte">
+          <video poster="exemplares/exemplares-3-poster.jpg" id="exemplar-film-3" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-3-poster.jpg" width="540" height="960" aria-label="Jubaea chilensis plantada com grua num contentor de grande porte">
             <source src="exemplares/exemplares-3.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-3">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-3">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1361,10 +1898,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="exemplar-film-4" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-4-poster.jpg" width="540" height="960" aria-label="Phoenix reclinata de vários caules, num vaso de grande porte">
+          <video poster="exemplares/exemplares-4-poster.jpg" id="exemplar-film-4" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-4-poster.jpg" width="540" height="960" aria-label="Phoenix reclinata de vários caules, num vaso de grande porte">
             <source src="exemplares/exemplares-4.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-4">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-4">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1373,10 +1910,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="exemplar-film-5" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-5-poster.jpg" width="540" height="960" aria-label="Livistona num vaso de grande porte">
+          <video poster="exemplares/exemplares-5-poster.jpg" id="exemplar-film-5" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-5-poster.jpg" width="540" height="960" aria-label="Livistona num vaso de grande porte">
             <source src="exemplares/exemplares-5.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-5">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-5">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1385,10 +1922,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="exemplar-film-6" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-6-poster.jpg" width="540" height="960" aria-label="Ceiba speciosa, com tronco espinhoso, num vaso de grande porte">
+          <video poster="exemplares/exemplares-6-poster.jpg" id="exemplar-film-6" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-6-poster.jpg" width="540" height="960" aria-label="Ceiba speciosa, com tronco espinhoso, num vaso de grande porte">
             <source src="exemplares/exemplares-6.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-6">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-6">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1397,10 +1934,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="exemplar-film-7" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-7-poster.jpg" width="540" height="960" aria-label="Loropetalum Black Pearl, macro bonsai de folhagem púrpura, num vaso">
+          <video poster="exemplares/exemplares-7-poster.jpg" id="exemplar-film-7" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-7-poster.jpg" width="540" height="960" aria-label="Loropetalum Black Pearl, macro bonsai de folhagem púrpura, num vaso">
             <source src="exemplares/exemplares-7.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-7">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-7">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1409,10 +1946,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="exemplar-film-8" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-8-poster.jpg" width="540" height="960" aria-label="Lagerstroemia indica em vaso ânfora, com flores cor-de-rosa">
+          <video poster="exemplares/exemplares-8-poster.jpg" id="exemplar-film-8" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-8-poster.jpg" width="540" height="960" aria-label="Lagerstroemia indica em vaso ânfora, com flores cor-de-rosa">
             <source src="exemplares/exemplares-8.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-8">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-8">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1421,10 +1958,10 @@
       </figure>
       <figure class="obra">
         <div class="park-player">
-          <video id="exemplar-film-9" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-9-poster.jpg" width="540" height="960" aria-label="Ficus microcarpa bonsai, com tronco grosso e copa podada, num vaso">
+          <video poster="exemplares/exemplares-9-poster.jpg" id="exemplar-film-9" class="park-film story-film" controls playsinline muted preload="none" data-poster="exemplares/exemplares-9-poster.jpg" width="540" height="960" aria-label="Ficus microcarpa bonsai, com tronco grosso e copa podada, num vaso">
             <source src="exemplares/exemplares-9.mp4" type="video/mp4">
           </video>
-          <button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-9">Ligar o som</button>
+          <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="exemplar-film-9">Ligar o som</button></span>
           <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
         </div>
         <figcaption>
@@ -1442,10 +1979,10 @@
     </div>
     <div class="park-stage">
       <div class="park-player">
-          <video id="park-film" class="park-film story-film" controls playsinline muted preload="none" data-poster="park/park-poster.jpg" width="540" height="960" aria-label="Filme do showroom The Park, com exemplares de grande porte em vasos">
+          <video poster="park/park-poster.jpg" id="park-film" class="park-film story-film" controls playsinline muted preload="none" data-poster="park/park-poster.jpg" width="540" height="960" aria-label="Filme do showroom The Park, com exemplares de grande porte em vasos">
           <source src="park/park-showroom.mp4" type="video/mp4">
         </video>
-        <button type="button" class="park-sound" aria-pressed="false" aria-controls="park-film">Ligar o som</button>
+        <span data-nosnippet><button type="button" class="park-sound" aria-pressed="false" aria-controls="park-film">Ligar o som</button></span>
         <a class="film-ig" href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Ver o vídeo completo no Instagram" title="Ver o vídeo completo no Instagram"><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true" focusable="false"><path fill="currentColor" d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 1 0 0 12.324 6.162 6.162 0 0 0 0-12.324zM12 16a4 4 0 1 1 0-8 4 4 0 0 1 0 8zm6.406-11.845a1.44 1.44 0 1 0 0 2.881 1.44 1.44 0 0 0 0-2.881z"/></svg></a>
       </div>
       <figure class="park-photo">
@@ -1454,6 +1991,21 @@
           <img src="park/the-park.jpg" width="1350" height="1080" alt="Alameda relvada do showroom The Park, com árvores em vasos de grande porte" loading="lazy" decoding="async">
         </picture>
       </figure>
+    </div>
+  </section>
+
+  <section class="temas reveal" id="temas" aria-labelledby="titulo-temas">
+    <div class="temas-copy">
+      <p class="eyebrow">O horto</p>
+      <h2 id="titulo-temas">Plantas ornamentais, palmeiras e paisagismo</h2>
+      <p>Conheça a nossa produção e os nossos serviços, em Perre, Viana do Castelo.</p>
+    </div>
+    <div class="tema-grid">
+      <a class="tema-card" href="/plantas-ornamentais/"><img src="/producao/producao-2-poster.jpg" width="540" height="960" alt="Plantas jovens em vasos no interior da estufa" loading="lazy" decoding="async"><span>Plantas ornamentais</span></a>
+      <a class="tema-card" href="/palmeiras/"><img src="/exemplares/exemplares-1-poster.jpg" width="540" height="960" alt="Palmeiras Roystonea regia" loading="lazy" decoding="async"><span>Palmeiras</span></a>
+      <a class="tema-card" href="/arvores-de-grande-porte/"><img src="/exemplares/exemplares-2-poster.jpg" width="540" height="960" alt="Exemplar de Olea Calábria" loading="lazy" decoding="async"><span>Árvores de grande porte</span></a>
+      <a class="tema-card" href="/paisagismo/"><img src="/obras/obras-1-poster.jpg" width="540" height="960" alt="Plantação de palmeiras de grande porte em obra de paisagismo" loading="lazy" decoding="async"><span>Paisagismo e obras</span></a>
+      <a class="tema-card" href="/profissionais/"><img src="/producao/producao-poster.jpg" width="540" height="960" alt="Campos de produção do Horto da Santas" loading="lazy" decoding="async"><span>Venda a profissionais</span></a>
     </div>
   </section>
 
@@ -1471,8 +2023,9 @@
   <footer class="site-footer">
     <img class="footer-logo" src="logo/HdS_logo_2026_cor.svg" width="1545" height="1678" alt="">
     <p class="motto-line"><picture><source srcset="logo/HdS_slogan_more_than_plants.webp" type="image/webp"><img class="slogan-img" src="logo/HdS_slogan_more_than_plants.png" width="948" height="175" alt="More than plants"></picture></p>
-    <p class="contact">Caminho da Vitória, 4925-586 Perre, Viana do Castelo · <a href="tel:+351915982897">915 982 897</a> · <a href="https://wa.me/351915982897" target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (abre num novo separador)</span></a> · <a href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre num novo separador)</span></a></p>
+    <p class="contact">Caminho da Vitória, 4925-586 Perre, Viana do Castelo · <a href="tel:+351915982897">915 982 897</a> · <a href="https://wa.me/351915982897" target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (abre num novo separador)</span></a> · <a href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @hortodasantas">Instagram @hortodasantas<span class="sr-only"> (abre num novo separador)</span></a></p>
     <p class="contact">Segunda a sexta, 8h às 17h · Sábado e domingo, 8h às 12h · Visitas de preferência por marcação</p>
+    <p class="contact footer-links" data-nosnippet><a href="/">Início</a> · <a href="/plantas-ornamentais/">Plantas ornamentais</a> · <a href="/palmeiras/">Palmeiras</a> · <a href="/arvores-de-grande-porte/">Árvores de grande porte</a> · <a href="/paisagismo/">Paisagismo e obras</a> · <a href="/profissionais/">Venda a profissionais</a> · <a href="/videos.html">Vídeos</a></p>
     <p>José Felgueiras Gonçalves, Unipessoal Lda · NIPC 516116320 · Perre, Viana do Castelo</p>
   </footer>
 
