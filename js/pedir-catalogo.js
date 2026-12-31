@@ -4,28 +4,36 @@
 
   var status = document.getElementById("form-status");
   var submit = form.querySelector('button[type="submit"]');
+  var title = document.getElementById("form-lista-titulo");
   var listas = {
     "Lista de Disponível 2027": {
-      key: "hds-acesso-lista-2027",
-      page: "/encomendas/lista-disponivel-2027/",
       pdf: "/m/hds-k9p2/lista-disponivel-2027.pdf",
       file: "Horto-da-Santas-Lista-Disponivel-2027.pdf"
     },
     "Lista das Oliveiras": {
-      key: "hds-acesso-oliveiras",
-      page: "/encomendas/lista-das-oliveiras/",
       pdf: "/m/hds-k9p2/oliveiras.pdf",
       file: "Oliveiras-Horto-da-Santas.pdf"
     }
   };
 
+  function choose(name) {
+    var input = form.querySelector('input[name="lista"][value="' + name + '"]');
+    if (input) input.checked = true;
+    if (title) title.textContent = "Pedir " + name;
+    form.hidden = false;
+    form.scrollIntoView({ behavior: "smooth", block: "start" });
+  }
+
+  document.querySelectorAll("[data-lista]").forEach(function (button) {
+    button.addEventListener("click", function () {
+      choose(button.getAttribute("data-lista"));
+    });
+  });
+
   var params = new URLSearchParams(window.location.search);
   var preset = params.get("lista") || "";
   if (preset === "Oliveiras") preset = "Lista das Oliveiras";
-  if (listas[preset]) {
-    var chosen = form.querySelector('input[name="lista"][value="' + preset + '"]');
-    if (chosen) chosen.checked = true;
-  }
+  if (listas[preset]) choose(preset);
 
   function showError(message) {
     status.hidden = false;
@@ -39,7 +47,7 @@
 
     var selected = form.querySelector('input[name="lista"]:checked');
     if (!selected || !listas[selected.value]) {
-      showError("Escolha a lista que pretende consultar.");
+      showError("Escolha a lista que pretende descarregar.");
       return;
     }
 
@@ -84,19 +92,19 @@
       .then(function (result) {
         var success = result.ok && (result.data.success === true || result.data.success === "true");
         if (!success) throw new Error("envio");
-        try {
-          sessionStorage.setItem(lista.key, "1");
-        } catch (e) {}
+        status.className = "form-status";
+        status.textContent = "Obrigado. O download da lista vai começar.";
         var download = document.createElement("a");
         download.href = lista.pdf;
         download.download = lista.file;
         document.body.appendChild(download);
         download.click();
         download.remove();
-        location.href = lista.page;
       })
       .catch(function () {
-        showError("Não foi possível enviar o pedido. A lista não foi aberta. Tente novamente dentro de momentos.");
+        showError("Não foi possível enviar o pedido. O download não foi iniciado. Tente novamente dentro de momentos.");
+      })
+      .finally(function () {
         submit.disabled = false;
       });
   });
