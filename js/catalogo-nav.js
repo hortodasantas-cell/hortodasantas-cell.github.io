@@ -20,6 +20,15 @@
       drop.classList.toggle("is-open", !open);
       toggle.setAttribute("aria-expanded", open ? "false" : "true");
     });
+    toggle.addEventListener("keydown", function (event) {
+      if (event.key !== "ArrowDown") return;
+      event.preventDefault();
+      closeOthers(drop);
+      drop.classList.add("is-open");
+      toggle.setAttribute("aria-expanded", "true");
+      var first = drop.querySelector(".nav-drop-menu a");
+      if (first) first.focus();
+    });
   });
 
   document.addEventListener("keydown", function (event) {
