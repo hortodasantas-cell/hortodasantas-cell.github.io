@@ -88,13 +88,12 @@
       </article>
     </div>
     <p class="contact"><a href="/encomendar/">Encomendar</a></p>
-    <form class="form-card" id="pedido-catalogo" action="https://formsubmit.co/hortodasantas@gmail.com" method="POST" hidden>
-      <input type="hidden" name="_subject" value="Pedido de lista - site">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
+    <form class="form-card" id="pedido-catalogo" action="https://api.web3forms.com/submit" method="POST" hidden>
+      <input type="hidden" name="access_key" value="2aec4f73-3578-4c52-81b7-d737cb249358">
+      <input type="hidden" name="subject" value="Pedido de lista - site">
+      <input type="hidden" name="from_name" value="Site Horto da Santas">
       <div class="hp-field" aria-hidden="true">
-        <label for="honey">Não preencher</label>
-        <input id="honey" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
       </div>
       <h2 id="form-lista-titulo">Pedir lista</h2>
       <div class="field">
@@ -169,6 +168,6 @@
     })();
   </script>
   <script src="/js/catalogo-nav.js"></script>
-  <script src="/js/pedir-catalogo.js?v=20261231d"></script>
+  <script src="/js/pedir-catalogo.js?v=20261231e"></script>
 </body>
 </html>
