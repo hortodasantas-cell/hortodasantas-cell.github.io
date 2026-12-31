@@ -14,16 +14,22 @@
       pdf: "/m/hds-k9p2/oliveiras.pdf",
       file: "Oliveiras-Horto-da-Santas.pdf"
     },
-    "Plantas V9CM": {
+    "gramineas-vivazes-v9cm": {
       pdf: "/m/hds-k9p2/plantas-v9cm.pdf",
-      file: "Plantas-V9CM-Horto-da-Santas.pdf"
+      file: "Gramineas-Vivazes-V9CM-Horto-da-Santas.pdf",
+      label: "Gramíneas & Vivazes V9CM"
+    },
+    "acers-arvores-ornamentais": {
+      pdf: "/m/hds-k9p2/acers-arvores-ornamentais.pdf",
+      file: "Acers-Arvores-Ornamentais-Horto-da-Santas.pdf",
+      label: "Acers & Árvores Ornamentais"
     }
   };
 
   function choose(name) {
     var input = form.querySelector('input[name="lista"][value="' + name + '"]');
     if (input) input.checked = true;
-    if (title) title.textContent = "Pedir " + name;
+    if (title) title.textContent = "Pedir " + ((listas[name] && listas[name].label) || name);
     form.hidden = false;
     form.scrollIntoView({ behavior: "smooth", block: "start" });
   }
@@ -38,6 +44,9 @@
   var preset = params.get("lista") || "";
   if (preset === "Lista de Disponível 2027") preset = "Stock Disponível 2027";
   if (preset === "Lista das Oliveiras") preset = "Oliveiras";
+  preset = preset.normalize("NFC");
+  if (preset === "Plantas V9CM" || /^gram[ií]neas/i.test(preset) || /^grasses/i.test(preset)) preset = "gramineas-vivazes-v9cm";
+  if (/^acers/i.test(preset)) preset = "acers-arvores-ornamentais";
   if (listas[preset]) choose(preset);
 
   function showError(message) {
@@ -111,9 +120,9 @@
       morada: form.morada.value.trim(),
       email: form.email.value.trim(),
       telefone: form.telefone.value.trim(),
-      lista_pedida: selected.value,
+      lista_pedida: lista.label || selected.value,
       consentimento: form.consentimento.checked ? "Autorizo o Horto da Santas a usar estes dados para responder ao meu pedido" : "",
-      _subject: "Pedido de lista - " + selected.value,
+      _subject: "Pedido de lista - " + (lista.label || selected.value),
       _template: "table",
       _captcha: "false",
       _honey: ""
