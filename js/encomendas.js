@@ -41,18 +41,18 @@
   }
 
   function submitClassic(payload) {
-    var iframe = document.getElementById("formsubmit-sink");
+    var iframe = document.getElementById("web3forms-sink");
     if (!iframe) {
       iframe = document.createElement("iframe");
-      iframe.id = "formsubmit-sink";
-      iframe.name = "formsubmit-sink";
+      iframe.id = "web3forms-sink";
+      iframe.name = "web3forms-sink";
       iframe.hidden = true;
       document.body.appendChild(iframe);
     }
     var classic = document.createElement("form");
     classic.method = "POST";
-    classic.action = "https://formsubmit.co/hortodasantas@gmail.com";
-    classic.target = "formsubmit-sink";
+    classic.action = "https://api.web3forms.com/submit";
+    classic.target = "web3forms-sink";
     classic.hidden = true;
     Object.keys(payload).forEach(function (key) {
       var input = document.createElement("input");
@@ -69,8 +69,8 @@
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     if (!form.reportValidity()) return;
-    var honey = form.querySelector('[name="_honey"]');
-    if (honey && honey.value) {
+    var honey = form.querySelector('[name="botcheck"]');
+    if (honey && honey.checked) {
       status.hidden = false;
       status.className = "form-status is-error";
       status.textContent = fallback;
@@ -78,6 +78,10 @@
     }
 
     var payload = {
+      access_key: "2aec4f73-3578-4c52-81b7-d737cb249358",
+      from_name: "Site Horto da Santas",
+      replyto: form.email.value.trim(),
+      subject: "Pedido de cotação - site",
       nome: form.nome.value.trim(),
       empresa: form.empresa.value.trim(),
       morada: form.morada.value.trim(),
@@ -89,10 +93,6 @@
       data_pretendida: form.data_pretendida.value,
       mensagem: form.mensagem.value.trim(),
       consentimento: "Autorizo o Horto da Santas a usar estes dados para responder ao meu pedido",
-      _subject: "Pedido de cotação - site",
-      _template: "table",
-      _captcha: "false",
-      _honey: ""
     };
 
     submit.disabled = true;
@@ -100,7 +100,7 @@
     status.className = "form-status";
     status.textContent = "A enviar o pedido…";
 
-    fetch("https://formsubmit.co/ajax/hortodasantas@gmail.com", {
+    fetch("https://api.web3forms.com/submit", {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
@@ -116,7 +116,7 @@
       .then(function (result) {
         var success = result.ok && (result.data.success === true || result.data.success === "true");
         if (!success) {
-          console.error("FormSubmit não confirmou o envio.", result.data);
+          console.error("Web3Forms não confirmou o envio.", result.data);
           submitClassic(payload);
           status.className = "form-status is-error";
           status.textContent = fallback;
@@ -130,7 +130,7 @@
         addRow();
       })
       .catch(function (error) {
-        console.error("FormSubmit falhou.", error);
+        console.error("Web3Forms falhou.", error);
         submitClassic(payload);
         status.className = "form-status is-error";
         status.textContent = fallback;
