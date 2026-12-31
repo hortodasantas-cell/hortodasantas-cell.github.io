@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
+Disallow: /m/hds-k9p2/
 
 Sitemap: https://www.hortodasantas.pt/sitemap.xml

@@ -1300,4 +1300,24 @@
       <video:family_friendly>yes</video:family_friendly>
     </video:video>
   </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/stock/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/stock/oliveiras/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/disponivel/lista-2027/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/pedir-catalogo/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
+  <url>
+    <loc>https://www.hortodasantas.pt/encomendas/</loc>
+    <lastmod>2026-12-31</lastmod>
+  </url>
 </urlset>
