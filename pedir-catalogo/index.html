@@ -3,9 +3,9 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Pedir catálogo | Horto da Santas</title>
-  <meta name="description" content="Peça o catálogo do Horto da Santas e descarregue a lista depois de enviar o formulário.">
-  <meta name="robots" content="index, follow">
+  <title>Pedir lista | Horto da Santas</title>
+  <meta name="description" content="Preencha o formulário para consultar uma lista do Horto da Santas.">
+  <meta name="robots" content="noindex, follow">
   <meta name="theme-color" content="#000000">
   <meta name="color-scheme" content="dark">
   <link rel="canonical" href="https://www.hortodasantas.pt/pedir-catalogo/">
@@ -35,10 +35,7 @@
         <a href="/#exemplares">Exemplares</a>
         <a href="/#contacto">Contacto</a>
         <a href="/videos.html">Vídeos</a>
-        <a href="/stock/oliveiras/">Stock</a>
-        <a href="/disponivel/lista-2027/">Disponível</a>
         <a href="/encomendas/">Encomendas</a>
-        <a href="/pedir-catalogo/">Pedir catálogo</a>
       </div>
       <a href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (abre num novo separador)</span></a>
       <a href="https://wa.me/351915982897" target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (abre num novo separador)</span></a>
@@ -47,9 +44,9 @@
   </header>
   <main class="catalog-wrap" id="conteudo">
     <div class="catalog-head">
-      <p class="eyebrow">Catálogos</p>
-      <h1>Pedir catálogo</h1>
-      <p>Preencha o formulário para receber o catálogo por email e descarregar a lista em PDF.</p>
+      <p class="eyebrow">Encomendas</p>
+      <h1>Pedir lista</h1>
+      <p>Preencha o formulário para abrir a lista. Os campos nome, morada, email e telefone são obrigatórios.</p>
     </div>
     <form class="form-card" id="pedido-catalogo" action="https://formsubmit.co/hortodasantas@gmail.com" method="POST">
       <input type="hidden" name="_subject" value="Pedido de catálogo - site">
@@ -76,40 +73,18 @@
         <input id="telefone" name="telefone" type="tel" required autocomplete="tel">
       </div>
       <fieldset class="field">
-        <legend>Tipo de cliente</legend>
-        <label class="choice"><input type="radio" name="tipo_cliente" value="Profissional" required> Profissional</label>
-        <label class="choice"><input type="radio" name="tipo_cliente" value="Particular" required> Particular</label>
+        <legend>Lista pretendida</legend>
+        <label class="choice"><input type="radio" name="lista" value="Lista de Disponível 2027" required> Lista de Disponível 2027</label>
+        <label class="choice"><input type="radio" name="lista" value="Lista das Oliveiras" required> Lista das Oliveiras</label>
       </fieldset>
-      <div class="field">
-        <label for="empresa">Empresa</label>
-        <input id="empresa" name="empresa" type="text" autocomplete="organization">
-      </div>
-      <div class="field">
-        <label for="localidade">Localidade / país</label>
-        <input id="localidade" name="localidade" type="text" autocomplete="country-name">
-      </div>
-      <fieldset class="field">
-        <legend>Catálogos pretendidos</legend>
-        <label class="choice"><input type="checkbox" name="catalogos" value="Oliveiras"> Oliveiras</label>
-        <label class="choice"><input type="checkbox" name="catalogos" value="Lista de Disponível 2027"> Lista de Disponível 2027</label>
-      </fieldset>
-      <div class="field">
-        <label for="especies">Espécies de interesse</label>
-        <input id="especies" name="especies" type="text">
-      </div>
-      <div class="field">
-        <label for="mensagem">Mensagem</label>
-        <textarea id="mensagem" name="mensagem"></textarea>
-      </div>
       <label class="choice">
         <input type="checkbox" name="consentimento" value="sim" required>
         Autorizo o Horto da Santas a usar estes dados para responder ao meu pedido
       </label>
       <div class="catalog-actions">
-        <button class="btn" type="submit">Enviar pedido</button>
+        <button class="btn" type="submit">Enviar e abrir a lista</button>
       </div>
       <p class="form-status" id="form-status" hidden></p>
-      <div class="download-box" id="download-box" hidden></div>
     </form>
   </main>
   <footer class="site-footer">
@@ -117,7 +92,7 @@
     <p class="motto-line"><picture><source srcset="/logo/HdS_slogan_more_than_plants.webp" type="image/webp"><img class="slogan-img" src="/logo/HdS_slogan_more_than_plants.png" width="948" height="175" alt="More than plants"></picture></p>
     <p class="contact">Caminho da Vitória, 4925-586 Perre, Viana do Castelo · <a href="tel:+351915982897">915 982 897</a> · <a href="https://wa.me/351915982897" target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (abre num novo separador)</span></a> · <a href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer" aria-label="Instagram @hortodasantas">Instagram @hortodasantas<span class="sr-only"> (abre num novo separador)</span></a></p>
     <p class="contact">Segunda a sexta, 8h às 17h · Sábado e domingo, 8h às 12h · Visitas de preferência por marcação</p>
-    <p class="contact footer-links" data-nosnippet><a href="/">Início</a> · <a href="/stock/oliveiras/">Stock</a> · <a href="/disponivel/lista-2027/">Disponível</a> · <a href="/pedir-catalogo/">Pedir catálogo</a> · <a href="/plantas-ornamentais/">Plantas ornamentais</a> · <a href="/palmeiras/">Palmeiras</a> · <a href="/videos.html">Vídeos</a></p>
+    <p class="contact footer-links" data-nosnippet><a href="/">Início</a> · <a href="/encomendas/">Encomendas</a> · <a href="/plantas-ornamentais/">Plantas ornamentais</a> · <a href="/palmeiras/">Palmeiras</a> · <a href="/videos.html">Vídeos</a></p>
     <p>José Felgueiras Gonçalves, Unipessoal Lda · NIPC 516116320 · Perre, Viana do Castelo</p>
   </footer>
   <script>
