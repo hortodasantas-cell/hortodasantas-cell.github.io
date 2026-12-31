@@ -6,7 +6,6 @@
   var downloads = document.getElementById("download-box");
   var submit = form.querySelector('button[type="submit"]');
   var files = {
-    "Stock Campo 6": { href: "/m/hds-k9p2/stock-campo-6.pdf", name: "Horto-da-Santas-Stock-Campo-6.pdf" },
     "Oliveiras": { href: "/m/hds-k9p2/oliveiras.pdf", name: "Oliveiras-Horto-da-Santas.pdf" },
     "Lista de Disponível 2027": { href: "/m/hds-k9p2/lista-disponivel-2027.pdf", name: "Horto-da-Santas-Lista-Disponivel-2027.pdf" }
   };
