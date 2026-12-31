@@ -6,11 +6,11 @@
   var submit = form.querySelector('button[type="submit"]');
   var title = document.getElementById("form-lista-titulo");
   var listas = {
-    "Lista de Disponível 2027": {
+    "Stock Disponível 2027": {
       pdf: "/m/hds-k9p2/lista-disponivel-2027.pdf",
-      file: "Horto-da-Santas-Lista-Disponivel-2027.pdf"
+      file: "Horto-da-Santas-Stock-Disponivel-2027.pdf"
     },
-    "Lista das Oliveiras": {
+    "Oliveiras": {
       pdf: "/m/hds-k9p2/oliveiras.pdf",
       file: "Oliveiras-Horto-da-Santas.pdf"
     }
@@ -32,7 +32,8 @@
 
   var params = new URLSearchParams(window.location.search);
   var preset = params.get("lista") || "";
-  if (preset === "Oliveiras") preset = "Lista das Oliveiras";
+  if (preset === "Lista de Disponível 2027") preset = "Stock Disponível 2027";
+  if (preset === "Lista das Oliveiras") preset = "Oliveiras";
   if (listas[preset]) choose(preset);
 
   function showError(message) {
