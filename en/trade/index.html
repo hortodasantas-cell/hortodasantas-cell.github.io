@@ -1321,6 +1321,7 @@
   ]
 }
   </script>
+  <link rel="stylesheet" href="/css/catalogo-nav.css">
 </head>
 <body>
   <a class="skip" href="#conteudo">Skip to content</a>
@@ -1331,7 +1332,7 @@
     </a>
     <button type="button" class="nav-toggle" aria-expanded="false" aria-controls="nav-sections">Menu</button>
     <nav class="site-nav" aria-label="Main">
-      <div class="nav-sections" id="nav-sections">
+                        <div class="nav-sections" id="nav-sections">
         <a href="/en/#producao">Production</a>
         <a href="/en/#paisagismo">Landscaping</a>
         <a href="/en/#obras">Projects</a>
@@ -1339,6 +1340,17 @@
         <a href="/en/#exemplares">Specimens</a>
         <a href="/en/#contacto">Contact</a>
         <a href="/en/videos.html">Videos</a>
+        <div class="nav-drop">
+          <a href="/stock/">Stock</a>
+          <button type="button" class="nav-drop-toggle" aria-expanded="false" aria-controls="submenu-stock">Menu Stock</button>
+          <div class="nav-drop-menu" id="submenu-stock">
+            <a href="/stock/">Campo 6</a>
+            <a href="/stock/oliveiras/">Oliveiras</a>
+          </div>
+        </div>
+        <a href="/disponivel/lista-2027/">Disponível</a>
+        <a href="/encomendas/">Encomendas</a>
+        <a href="/pedir-catalogo/">Pedir catálogo</a>
       </div>
       <a href="https://www.instagram.com/hortodasantas/" target="_blank" rel="noopener noreferrer">Instagram<span class="sr-only"> (opens in a new tab)</span></a>
       <a href="https://wa.me/351915982897" target="_blank" rel="noopener noreferrer">WhatsApp<span class="sr-only"> (opens in a new tab)</span></a>
@@ -1718,5 +1730,6 @@
       onScroll();
     })();
   </script>
+  <script src="/js/catalogo-nav.js"></script>
 </body>
 </html>

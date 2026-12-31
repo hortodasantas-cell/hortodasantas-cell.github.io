@@ -1,0 +1,107 @@
+(function () {
+  var form = document.getElementById("pedido-encomenda");
+  if (!form) return;
+
+  var linhas = document.getElementById("plantas-linhas");
+  var addBtn = document.getElementById("acrescentar-planta");
+  var status = document.getElementById("form-status");
+  var submit = form.querySelector('button[type="submit"]');
+  var count = 0;
+
+  function addRow() {
+    count += 1;
+    var row = document.createElement("div");
+    row.className = "planta-linha";
+    row.innerHTML =
+      '<div class="field"><label>Espécie / variedade</label>' +
+      '<input type="text" name="especie_' + count + '" list="sugestoes-plantas" required></div>' +
+      '<div class="field"><label>Medida / vaso</label>' +
+      '<input type="text" name="medida_' + count + '"></div>' +
+      '<div class="field"><label>Quantidade</label>' +
+      '<input type="number" name="quantidade_' + count + '" min="1" step="1" required></div>' +
+      '<button type="button" class="btn btn-ghost remover-planta">Remover</button>';
+    linhas.appendChild(row);
+    row.querySelector(".remover-planta").addEventListener("click", function () {
+      if (linhas.children.length === 1) return;
+      row.remove();
+    });
+  }
+
+  addBtn.addEventListener("click", addRow);
+  addRow();
+
+  function plantasTexto() {
+    return Array.prototype.map.call(linhas.querySelectorAll(".planta-linha"), function (row, index) {
+      var especie = row.querySelector('[name^="especie_"]').value.trim();
+      var medida = row.querySelector('[name^="medida_"]').value.trim();
+      var quantidade = row.querySelector('[name^="quantidade_"]').value.trim();
+      return (index + 1) + ". " + especie + " | " + (medida || "medida sob consulta") + " | qtd " + quantidade;
+    }).join("\n");
+  }
+
+  form.addEventListener("submit", function (event) {
+    event.preventDefault();
+    if (!form.reportValidity()) return;
+    var honey = form.querySelector('[name="_honey"]');
+    if (honey && honey.value) {
+      status.hidden = false;
+      status.className = "form-status is-error";
+      status.textContent = "Não foi possível enviar o pedido. Tente novamente.";
+      return;
+    }
+
+    var payload = {
+      nome: form.nome.value.trim(),
+      empresa: form.empresa.value.trim(),
+      morada: form.morada.value.trim(),
+      email: form.email.value.trim(),
+      telefone: form.telefone.value.trim(),
+      tipo_cliente: form.tipo_cliente.value,
+      plantas_pretendidas: plantasTexto(),
+      local_entrega: form.local_entrega.value.trim(),
+      data_pretendida: form.data_pretendida.value,
+      mensagem: form.mensagem.value.trim(),
+      consentimento: "Autorizo o Horto da Santas a usar estes dados para responder ao meu pedido",
+      _subject: "Pedido de cotação - site",
+      _template: "table",
+      _captcha: "false",
+      _honey: ""
+    };
+
+    submit.disabled = true;
+    status.hidden = false;
+    status.className = "form-status";
+    status.textContent = "A enviar o pedido…";
+
+    fetch("https://formsubmit.co/ajax/hortodasantas@gmail.com", {
+      method: "POST",
+      headers: {
+        "Content-Type": "application/json",
+        Accept: "application/json"
+      },
+      body: JSON.stringify(payload)
+    })
+      .then(function (response) {
+        return response.json().then(function (data) {
+          return { ok: response.ok, data: data };
+        });
+      })
+      .then(function (result) {
+        var success = result.ok && (result.data.success === true || result.data.success === "true");
+        if (!success) throw new Error("envio");
+        status.className = "form-status";
+        status.textContent = "Obrigado. Enviaremos a cotação para o seu email brevemente.";
+        form.reset();
+        linhas.innerHTML = "";
+        count = 0;
+        addRow();
+      })
+      .catch(function () {
+        status.className = "form-status is-error";
+        status.textContent = "Não foi possível enviar o pedido. Tente novamente dentro de momentos.";
+      })
+      .finally(function () {
+        submit.disabled = false;
+      });
+  });
+})();
