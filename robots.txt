@@ -1,8 +1,5 @@
 User-agent: *
 Allow: /
 Disallow: /m/hds-k9p2/
-Disallow: /encomendas/lista-disponivel-2027/
-Disallow: /encomendas/lista-das-oliveiras/
-Disallow: /pedir-catalogo/
 
 Sitemap: https://www.hortodasantas.pt/sitemap.xml
