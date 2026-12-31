@@ -53,13 +53,12 @@
       <h2>Pedir cotação</h2>
       <p>Indique as plantas pretendidas. Enviaremos a cotação para o seu email.</p>
     </div>
-    <form class="form-card" id="pedido-encomenda" action="https://formsubmit.co/hortodasantas@gmail.com" method="POST">
-      <input type="hidden" name="_subject" value="Pedido de cotação - site">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
+    <form class="form-card" id="pedido-encomenda" action="https://api.web3forms.com/submit" method="POST">
+      <input type="hidden" name="access_key" value="2aec4f73-3578-4c52-81b7-d737cb249358">
+      <input type="hidden" name="subject" value="Pedido de cotação - site">
+      <input type="hidden" name="from_name" value="Site Horto da Santas">
       <div class="hp-field" aria-hidden="true">
-        <label for="honey-encomenda">Não preencher</label>
-        <input id="honey-encomenda" type="text" name="_honey" tabindex="-1" autocomplete="off">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" style="display:none">
       </div>
       <div class="field">
         <label for="nome">Nome</label>
@@ -530,6 +529,6 @@
     })();
   </script>
   <script src="/js/catalogo-nav.js"></script>
-  <script src="/js/encomendas.js?v=20261231"></script>
+  <script src="/js/encomendas.js?v=20261231b"></script>
 </body>
 </html>
