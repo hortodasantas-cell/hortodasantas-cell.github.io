@@ -101,6 +101,11 @@
         document.body.appendChild(download);
         download.click();
         download.remove();
+        var next = document.getElementById("apos-download");
+        if (next) {
+          next.hidden = false;
+          next.scrollIntoView({ behavior: "smooth", block: "center" });
+        }
       })
       .catch(function () {
         showError("Não foi possível enviar o pedido. O download não foi iniciado. Tente novamente dentro de momentos.");
