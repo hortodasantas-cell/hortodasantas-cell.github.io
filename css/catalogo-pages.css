@@ -229,7 +229,7 @@ textarea:focus-visible {
 }
 
 .site-footer .motto-line { margin-bottom: 0.7rem; }
-.site-footer .motto-line .slogan-img { width: 170px; }
+.site-footer .motto-line .slogan-img { display: block; width: 170px; max-width: 100%; height: auto; margin: 0 auto; }
 .site-footer .contact { margin-bottom: 0.4rem; color: var(--light); }
 .site-footer a { color: inherit; text-underline-offset: 0.18em; }
 .footer-links { margin: 0.2rem auto 0.6rem; }
