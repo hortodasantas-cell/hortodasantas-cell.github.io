@@ -13,6 +13,10 @@
     "Oliveiras": {
       pdf: "/m/hds-k9p2/oliveiras.pdf",
       file: "Oliveiras-Horto-da-Santas.pdf"
+    },
+    "Plantas V9CM": {
+      pdf: "/m/hds-k9p2/plantas-v9cm.pdf",
+      file: "Plantas-V9CM-Horto-da-Santas.pdf"
     }
   };
 
