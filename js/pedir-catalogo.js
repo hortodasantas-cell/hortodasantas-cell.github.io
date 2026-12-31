@@ -42,6 +42,49 @@
     status.textContent = message;
   }
 
+  function submitClassic(payload) {
+    var iframe = document.getElementById("formsubmit-sink");
+    if (!iframe) {
+      iframe = document.createElement("iframe");
+      iframe.id = "formsubmit-sink";
+      iframe.name = "formsubmit-sink";
+      iframe.hidden = true;
+      document.body.appendChild(iframe);
+    }
+    var classic = document.createElement("form");
+    classic.method = "POST";
+    classic.action = "https://formsubmit.co/hortodasantas@gmail.com";
+    classic.target = "formsubmit-sink";
+    classic.hidden = true;
+    Object.keys(payload).forEach(function (key) {
+      var input = document.createElement("input");
+      input.type = "hidden";
+      input.name = key;
+      input.value = payload[key];
+      classic.appendChild(input);
+    });
+    document.body.appendChild(classic);
+    classic.submit();
+    classic.remove();
+  }
+
+  function finishDownload(lista) {
+    status.hidden = false;
+    status.className = "form-status";
+    status.textContent = "Obrigado. O download da lista vai começar.";
+    var download = document.createElement("a");
+    download.href = lista.pdf;
+    download.download = lista.file;
+    document.body.appendChild(download);
+    download.click();
+    download.remove();
+    var next = document.getElementById("apos-download");
+    if (next) {
+      next.hidden = false;
+      next.scrollIntoView({ behavior: "smooth", block: "center" });
+    }
+  }
+
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     if (!form.reportValidity()) return;
@@ -92,23 +135,17 @@
       })
       .then(function (result) {
         var success = result.ok && (result.data.success === true || result.data.success === "true");
-        if (!success) throw new Error("envio");
-        status.className = "form-status";
-        status.textContent = "Obrigado. O download da lista vai começar.";
-        var download = document.createElement("a");
-        download.href = lista.pdf;
-        download.download = lista.file;
-        document.body.appendChild(download);
-        download.click();
-        download.remove();
-        var next = document.getElementById("apos-download");
-        if (next) {
-          next.hidden = false;
-          next.scrollIntoView({ behavior: "smooth", block: "center" });
+        if (!success) {
+          console.error("FormSubmit não confirmou o envio.", result.data);
+          submitClassic(payload);
         }
       })
-      .catch(function () {
-        showError("Não foi possível enviar o pedido. O download não foi iniciado. Tente novamente dentro de momentos.");
+      .catch(function (error) {
+        console.error("FormSubmit falhou.", error);
+        submitClassic(payload);
+      })
+      .then(function () {
+        finishDownload(lista);
       })
       .finally(function () {
         submit.disabled = false;

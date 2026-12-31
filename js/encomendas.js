@@ -7,6 +7,7 @@
   var status = document.getElementById("form-status");
   var submit = form.querySelector('button[type="submit"]');
   var count = 0;
+  var fallback = "Não foi possível enviar o pedido. Contacte-nos pelo email hortodasantas@gmail.com ou pelo telefone 915 982 897.";
 
   function addRow() {
     count += 1;
@@ -39,6 +40,32 @@
     }).join("\n");
   }
 
+  function submitClassic(payload) {
+    var iframe = document.getElementById("formsubmit-sink");
+    if (!iframe) {
+      iframe = document.createElement("iframe");
+      iframe.id = "formsubmit-sink";
+      iframe.name = "formsubmit-sink";
+      iframe.hidden = true;
+      document.body.appendChild(iframe);
+    }
+    var classic = document.createElement("form");
+    classic.method = "POST";
+    classic.action = "https://formsubmit.co/hortodasantas@gmail.com";
+    classic.target = "formsubmit-sink";
+    classic.hidden = true;
+    Object.keys(payload).forEach(function (key) {
+      var input = document.createElement("input");
+      input.type = "hidden";
+      input.name = key;
+      input.value = payload[key];
+      classic.appendChild(input);
+    });
+    document.body.appendChild(classic);
+    classic.submit();
+    classic.remove();
+  }
+
   form.addEventListener("submit", function (event) {
     event.preventDefault();
     if (!form.reportValidity()) return;
@@ -46,7 +73,7 @@
     if (honey && honey.value) {
       status.hidden = false;
       status.className = "form-status is-error";
-      status.textContent = "Não foi possível enviar o pedido. Tente novamente.";
+      status.textContent = fallback;
       return;
     }
 
@@ -88,7 +115,13 @@
       })
       .then(function (result) {
         var success = result.ok && (result.data.success === true || result.data.success === "true");
-        if (!success) throw new Error("envio");
+        if (!success) {
+          console.error("FormSubmit não confirmou o envio.", result.data);
+          submitClassic(payload);
+          status.className = "form-status is-error";
+          status.textContent = fallback;
+          return;
+        }
         status.className = "form-status";
         status.textContent = "Obrigado. Enviaremos a cotação para o seu email brevemente.";
         form.reset();
@@ -96,9 +129,11 @@
         count = 0;
         addRow();
       })
-      .catch(function () {
+      .catch(function (error) {
+        console.error("FormSubmit falhou.", error);
+        submitClassic(payload);
         status.className = "form-status is-error";
-        status.textContent = "Não foi possível enviar o pedido. Tente novamente dentro de momentos.";
+        status.textContent = fallback;
       })
       .finally(function () {
         submit.disabled = false;
