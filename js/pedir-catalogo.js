@@ -10,14 +10,14 @@
   var t = en ? {
     title: "Request ",
     sending: "Sending your request…",
-    success: "We have sent the list to your email.",
+    success: "We have received your request. The list will be sent to your email after validation by Horto da Santas.",
     choose: "Please choose the list you would like to receive.",
     invalid: "Please check the details you entered.",
     failed: "We could not send the list. Please try again or email us at hortodasantas@gmail.com."
   } : {
     title: "Pedir ",
     sending: "A enviar o pedido…",
-    success: "Enviámos a lista para o seu email.",
+    success: "Recebemos o seu pedido. A lista será enviada para o seu email após validação pelo Horto da Santas.",
     choose: "Escolha a lista que pretende receber.",
     invalid: "Verifique os dados preenchidos.",
     failed: "Não foi possível enviar a lista. Tente novamente ou escreva para hortodasantas@gmail.com."
